@@ -29,6 +29,7 @@ def test_maintenance_lowers_customer_facing_priority_after_the_p1_limit():
     at = chicago(2026, 10, 13, 23, 30)
     assert compute_priority("critical", True, at, in_maintenance=True) == "P2"
     assert compute_priority("major", True, at, in_maintenance=True) == "P2"
+    assert compute_priority("critical", True, chicago(2026, 10, 13, 14, 0), in_maintenance=True) == "P2"
 
 
 def test_maintenance_lowers_one_level():

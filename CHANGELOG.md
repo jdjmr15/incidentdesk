@@ -4,6 +4,8 @@ What changed for the people who use IncidentDesk: on-call engineers, support and
 
 ## Unreleased
 
+- Los incidentes de servicios customer-facing reciben mayor prioridad a cualquier hora, también durante maintenance.
+
 ## 1.4.0
 
 - The daily report counts incidents by the local calendar day.
