@@ -33,3 +33,6 @@ Behind? `python3 scripts/catchup.py --list` shows the tags of every section and 
 
 `data/demo/` is a seeded export of DemoSoft's incidents (`scripts/make_demo_data.py`); `mcp/incidentdesk_mcp.py` is the
 read-only IncidentDesk MCP server the agents use.
+
+
+
